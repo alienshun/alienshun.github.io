@@ -214,12 +214,34 @@ function getRouteEntryHead(routeEntry) {
 </style>`;
 }
 
+function loadOptionalSnippet(relPath) {
+  const abs = toRepoPath(relPath);
+  if (!fs.existsSync(abs)) return '';
+  return fs.readFileSync(abs, 'utf8').trimEnd();
+}
+
 function renderTemplate(template, entry) {
+  const enablePrecoverLoading = !entry.routeEntry;
+  const htmlClass = enablePrecoverLoading ? ' class="site-precover-loading-active"' : '';
+  const precoverHead = enablePrecoverLoading
+    ? `${loadOptionalSnippet('scripts/templates/precover_loading.head.html')}\n`
+    : '';
+  const precoverBody = enablePrecoverLoading
+    ? `${loadOptionalSnippet('scripts/templates/precover_loading.body.html')}\n`
+    : '';
+  const precoverScript = enablePrecoverLoading
+    ? '  <script src="./assets/js/Functions/general/SitePreCoverLoading.js"></script>\n'
+    : '';
+
   return template
     .replace(/\{\{GENERATED_NOTICE\}\}/g, config.generatedNotice || '')
+    .replace(/\{\{HTML_CLASS\}\}/g, htmlClass)
     .replace(/\{\{BASE_HREF\}\}/g, entry.baseHref)
     .replace(/\{\{ROUTE_ENTRY_HEAD\}\}/g, getRouteEntryHead(entry.routeEntry))
-    .replace(/\{\{TITLE\}\}/g, entry.title);
+    .replace(/\{\{TITLE\}\}/g, entry.title)
+    .replace(/\{\{PRECOVER_LOADING_HEAD\}\}/g, precoverHead)
+    .replace(/\{\{PRECOVER_LOADING_BODY\}\}/g, precoverBody)
+    .replace(/\{\{PRECOVER_LOADING_SCRIPT\}\}/g, precoverScript);
 }
 
 function ensureTrailingNewline(text) {
