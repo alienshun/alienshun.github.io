@@ -66,7 +66,7 @@
         </div>
         <div class="subsubheading">
           <div>项目负责人，国家级大学生创新创业训练计划</div>
-          <div>指导教师: <strong>高新亮 教授</strong>，中国科学技术大学</div>
+          <div>指导教师: <a class="resume-link" href="https://faculty.ustc.edu.cn/gaoxinliang/zh_CN/index.htm" target="_blank" rel="noopener noreferrer"><strong>高新亮 教授</strong></a>，<a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">地球和空间科学学院</a>，<a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">中国科学技术大学</a></div>
         </div>
         <ul>
           <li>研究了闪电激发的哨声波注入内磁层的路径与物理机制。</li>
@@ -98,15 +98,24 @@
           <span class="subheading-title">《量子力学C》课程助教</span>
           <span>2026年秋季</span>
         </div>
+        <div class="subsubheading">
+          <div>授课教师: <a class="resume-link" href="http://staff.ustc.edu.cn/~yzhphy/index.html" target="_blank" rel="noopener noreferrer"><strong>张扬 教授</strong></a>，<a class="resume-link" href="https://physics.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">物理学院</a>，<a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">中国科学技术大学</a></div>
+        </div>
 
         <div class="subheading">
           <span class="subheading-title">《电动力学》课程助教</span>
           <span>2026年春季</span>
         </div>
+        <div class="subsubheading">
+          <div>授课教师: <a class="resume-link" href="https://faculty.ustc.edu.cn/xtao/zh_CN/index.htm" target="_blank" rel="noopener noreferrer"><strong>陶鑫 教授</strong></a>，<a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">地球和空间科学学院</a>，<a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">中国科学技术大学</a></div>
+        </div>
 
         <div class="subheading">
           <span class="subheading-title">《理论力学A》课程助教</span>
           <span>2025年秋季</span>
+        </div>
+        <div class="subsubheading">
+          <div>授课教师: <a class="resume-link" href="https://faculty.ustc.edu.cn/liyi/zh_CN/index.htm" target="_blank" rel="noopener noreferrer"><strong>李毅 教授</strong></a>，<a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">地球和空间科学学院</a>，<a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">中国科学技术大学</a></div>
         </div>
       </div>
 

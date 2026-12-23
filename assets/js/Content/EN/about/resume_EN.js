@@ -66,7 +66,7 @@
         </div>
         <div class="subsubheading">
           <div>Principal Investigator, National Student Innovation Training Program</div>
-          <div>Advisor: <strong>Prof. Xinliang Gao</strong>, USTC</div>
+          <div>Advisor: <a class="resume-link" href="https://faculty.ustc.edu.cn/gaoxinliang/en/index.htm" target="_blank" rel="noopener noreferrer"><strong>Prof. Xinliang Gao</strong></a>, <a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Earth and Space Sciences</a>, <a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">USTC</a></div>
         </div>
         <ul>
           <li>Investigated the pathways and mechanisms of lightning-generated whistler waves injecting into the inner magnetosphere.</li>
@@ -98,15 +98,24 @@
           <span class="subheading-title">Teaching Assistant for Quantum Mechanics C</span>
           <span>Fall 2026</span>
         </div>
+        <div class="subsubheading">
+          <div>Instructor: <a class="resume-link" href="http://staff.ustc.edu.cn/~yzhphy/index.html" target="_blank" rel="noopener noreferrer"><strong>Prof. Yang Zhang</strong></a>, <a class="resume-link" href="https://physics.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">School of Physical Sciences</a>, <a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">USTC</a></div>
+        </div>
 
         <div class="subheading">
           <span class="subheading-title">Teaching Assistant for Electrodynamics</span>
           <span>Spring 2026</span>
         </div>
+        <div class="subsubheading">
+          <div>Instructor: <a class="resume-link" href="https://faculty.ustc.edu.cn/taoxin/en/index.htm" target="_blank" rel="noopener noreferrer"><strong>Prof. Xin Tao</strong></a>, <a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Earth and Space Sciences</a>, <a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">USTC</a></div>
+        </div>
 
         <div class="subheading">
           <span class="subheading-title">Teaching Assistant for Theoretical Mechanics A</span>
           <span>Fall 2025</span>
+        </div>
+        <div class="subsubheading">
+          <div>Instructor: <a class="resume-link" href="https://faculty.ustc.edu.cn/liyi/en/index.htm" target="_blank" rel="noopener noreferrer"><strong>Prof. Yi Li</strong></a>, <a class="resume-link" href="https://ess.ustc.edu.cn/main.htm" target="_blank" rel="noopener noreferrer">School of Earth and Space Sciences</a>, <a class="resume-link" href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">USTC</a></div>
         </div>
       </div>
 
