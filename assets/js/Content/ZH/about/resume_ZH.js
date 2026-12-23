@@ -73,8 +73,9 @@
           <li>开发了基于范艾伦探测器数据的自动化哨声波识别程序，并构建了内磁层哨声波综合数据库。</li>
           <li>分析了内磁层哨声波与地基闪电数据之间的相关性，评估了其季节依赖性。</li>
         </ul>
+      </div>
 
-        <div class="section">
+      <div class="section">
         <h2>野外实习经历</h2>
         <div class="subheading">
           <span class="subheading-title">海南空间天气野外实习</span>
@@ -97,24 +98,15 @@
           <span class="subheading-title">《量子力学C》课程助教</span>
           <span>2026年秋季</span>
         </div>
-        <div class="subsubheading">
-          <div>中国科学技术大学 地球和空间科学学院</div>
-        </div>
 
         <div class="subheading">
           <span class="subheading-title">《电动力学》课程助教</span>
           <span>2026年春季</span>
         </div>
-        <div class="subsubheading">
-          <div>中国科学技术大学 地球和空间科学学院</div>
-        </div>
 
         <div class="subheading">
           <span class="subheading-title">《理论力学A》课程助教</span>
           <span>2025年秋季</span>
-        </div>
-        <div class="subsubheading">
-          <div>中国科学技术大学 地球和空间科学学院</div>
         </div>
       </div>
 
