@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const GC_SITE = 'https://YOUR-SITE-CODE.goatcounter.com';
+  const GC_SITE = 'https://alienshun.goatcounter.com';
 
   const MAPMYVISITORS_MAP_SRC =
     'https://mapmyvisitors.com/map.js?d=YOUR_MAPMYVISITORS_KEY&cl=ffffff&w=a';
@@ -304,8 +304,8 @@
 
   /*
    * GoatCounter + MapMyVisitors disabled.
-   * To re-enable: uncomment scheduleVisibleResourceLoad() below and replace
-   * the placeholder keys (YOUR_SITE_CODE, YOUR_MAPMYVISITORS_KEY) above.
+   * To re-enable: uncomment scheduleVisibleResourceLoad() below and verify
+   * GC_SITE and YOUR_MAPMYVISITORS_KEY above.
    *
 function scheduleVisibleResourceLoad() {
     if (delayedLoadTimer) return;

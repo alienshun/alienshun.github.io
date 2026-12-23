@@ -59,25 +59,14 @@ module.exports = {
     {
       route: 'schedule/ustc_timetable/',
       routeEntry: true
-    },
-
-    {
-      route: 'life/activities_moments/',
-      routeEntry: true
-    },
-    {
-      route: 'life/meditations/',
-      routeEntry: true
     }
   ],
 
   /*
-    Life 活动详情页从 SiteResources.activitiesMoments.dates 自动读取。
-    例如 dates 中有 2026_03_20，就会生成：
-    life/activities_moments/2026_03_20/index.html
+    Life 活动详情页已停用；如需恢复，请开启 enabled 并恢复对应内容与路由模块。
   */
   activityMomentDetailEntries: {
-    enabled: true,
+    enabled: false,
     baseRoute: 'life/activities_moments'
   }
 };

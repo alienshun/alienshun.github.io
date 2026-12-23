@@ -4,9 +4,9 @@
   const CONFIG = {
     stylesheet: './assets/css/components/site-footer-label.css',
 
-    repositoryApi: 'https://api.github.com/repos/alienshun/new-homepage-testing',
+    repositoryApi: 'https://api.github.com/repos/alienshun/alienshun.github.io',
     githubProfile: 'https://github.com/alienshun',
-    copyright: 'Copyright © 2026 Jinghao Chen',
+    copyright: 'Copyright © 2026 alienshun',
     quote: 'You have reached the end of this page, but not the end of the journey.',
 
     /*

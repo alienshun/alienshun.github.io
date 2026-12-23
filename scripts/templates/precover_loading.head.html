@@ -132,9 +132,38 @@ html.site-precover-loading-active body {
   animation-delay: var(--d, 0s);
 }
 
-#site-precover-loading .sp-formula.cyan { color: rgba(154, 218, 255, 0.9); }
-#site-precover-loading .sp-formula.gold { color: rgba(232, 208, 150, 0.88); }
-#site-precover-loading .sp-formula.violet { color: rgba(196, 180, 255, 0.86); }
+#site-precover-loading .sp-formula sub,
+#site-precover-loading .sp-formula sup,
+#site-precover-loading .sp-symbol-orbit sub,
+#site-precover-loading .sp-symbol-orbit sup {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+#site-precover-loading .sp-formula sup,
+#site-precover-loading .sp-symbol-orbit sup {
+  top: -0.45em;
+}
+
+#site-precover-loading .sp-formula sub,
+#site-precover-loading .sp-symbol-orbit sub {
+  bottom: -0.22em;
+}
+
+#site-precover-loading .sp-formula.cyan {
+  color: rgba(154, 218, 255, 0.9);
+  text-shadow: 0 0 12px var(--sp-cyan);
+}
+#site-precover-loading .sp-formula.gold {
+  color: rgba(232, 208, 150, 0.88);
+  text-shadow: 0 0 12px var(--sp-gold);
+}
+#site-precover-loading .sp-formula.violet {
+  color: rgba(196, 180, 255, 0.86);
+  text-shadow: 0 0 12px var(--sp-violet);
+}
 
 #site-precover-loading .sp-inner {
   position: relative;
@@ -413,3 +442,4 @@ html.site-precover-loading-active body {
   }
 }
 </style>
+<noscript><style>#site-precover-loading{display:none!important;}</style></noscript>

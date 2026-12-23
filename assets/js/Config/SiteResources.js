@@ -7,18 +7,6 @@
     ? window.SiteFonts.externalStyles
     : [];
 
-  const ACTIVITIES_MOMENTS = {
-    dates: [],
-
-    detailScript(lang, dateKey) {
-      return A + 'js/Content/' + lang + '/life/activities_moments_' + dateKey + '.js';
-    },
-
-    detailScripts(lang) {
-      return this.dates.map((dateKey) => this.detailScript(lang, dateKey));
-    }
-  };
-
   const FULL_CALENDAR = {
     styles: [
       {
@@ -76,8 +64,6 @@
       updateViaCache: 'none'
     },
 
-    activitiesMoments: ACTIVITIES_MOMENTS,
-
     /*
       Cover video resources are derived from images.coverFiles.
 
@@ -127,6 +113,10 @@
         fullCalendar: FULL_CALENDAR
       },
 
+      // Analytics disabled by default while Social stats UI is hidden.
+      // Uncomment to enable GoatCounter tracking on alienshun.goatcounter.com.
+      analytics: []
+      /*
       analytics: [
         {
           src: 'https://gc.zgo.at/count.js',
@@ -136,31 +126,11 @@
           }
         }
       ]
+      */
     },
 
     preload: {
-      fonts: {
-        lifeDisplay: [
-          {
-            href: A + 'fonts/Local_Display/HongLeiXingShuJianTi-2.woff2',
-            family: 'HongLeiXingShu Local',
-            type: 'font/woff2',
-            load: '1em "HongLeiXingShu Local"'
-          },
-          {
-            href: A + 'fonts/Local_Display/Beautiful-ES-1.woff2',
-            family: 'Beautiful ES Local',
-            type: 'font/woff2',
-            load: '1em "Beautiful ES Local"'
-          },
-          {
-            href: A + 'fonts/Local_Display/Cataneo%20BT.woff2',
-            family: 'Cataneo BT Local',
-            type: 'font/woff2',
-            load: '1em "Cataneo BT Local"'
-          }
-        ]
-      }
+      fonts: {}
     },
 
     styles: {
@@ -178,11 +148,7 @@
         A + 'css/cover/cover-shell.css',
         A + 'css/cover/cover-identity.css',
         A + 'css/cover/cover-enter.css'
-      ],
-
-      optional: {
-        blog: A + 'css/blog/blog.css'
-      }
+      ]
     },
 
     scripts: {
@@ -208,11 +174,7 @@
         A + 'js/Functions/bootstrap/BootstrapWarmup.js',
         A + 'js/Functions/bootstrap/BootstrapCoverInput.js',
         A + 'js/Functions/bootstrap/Bootstrap.js'
-      ],
-
-      optional: {
-        blog: A + 'js/Functions/blog/Blog.js'
-      }
+      ]
     },
 
     pages: {
@@ -288,25 +250,12 @@
         domId: 'life',
         mountId: 'mount-life',
         styles: [
-          A + 'css/life/life.css',
-          A + 'css/life/activities_moments-list.css',
-          A + 'css/life/activities_moments-detail.css',
-          A + 'css/life/meditations.css'
+          A + 'css/life/life.css'
         ],
         scripts: [
-          A + 'js/Functions/life/Life.js',
-
-          A + 'js/Content/EN/life/activities_moments_EN.js',
-          A + 'js/Content/ZH/life/activities_moments_ZH.js',
-
-          A + 'js/Functions/life/ActivitiesMomentsUtils.js',
-          A + 'js/Functions/life/ActivitiesMomentsIndex.js',
-          A + 'js/Functions/life/ActivitiesMomentsRender.js',
-          A + 'js/Functions/life/ActivitiesMomentsMedia.js',
-          A + 'js/Functions/life/ActivitiesMoments.js',
-
-          A + 'js/Functions/life/LifeMeditations.js',
-          A + 'js/Functions/life/LifeRoutes.js'
+          A + 'js/Content/EN/life/life_EN.js',
+          A + 'js/Content/ZH/life/life_ZH.js',
+          A + 'js/Functions/life/Life.js'
         ]
       }
     },
@@ -331,14 +280,6 @@
         'cover_11.webp',
         'cover_12.webp'
       ],
-
-      blog: {
-        background: A + 'images/blog/background.jpg',
-        backgroundPng: A + 'images/blog/background.png',
-        oldPaperTexture: A + 'images/blog/old-paper-texture.jpg',
-        scrollTexture: A + 'images/blog/scroll-texture.png',
-        fireAnimation: A + 'animation/blog/fire-animation.gif'
-      },
 
       about: {
         profile: A + 'images/about/profile.jpg'

@@ -64,17 +64,6 @@
         updateHistory: false,
         scroll: false
       });
-      return;
-    }
-
-    if (pageKey === 'life' &&
-        window.LifeRoutes &&
-        typeof window.LifeRoutes.activateView === 'function') {
-      window.LifeRoutes.activateView('activities_moments', {
-        updateHistory: false,
-        dateKey: null,
-        scroll: false
-      });
     }
   }
 

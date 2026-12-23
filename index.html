@@ -141,9 +141,38 @@ html.site-precover-loading-active body {
   animation-delay: var(--d, 0s);
 }
 
-#site-precover-loading .sp-formula.cyan { color: rgba(154, 218, 255, 0.9); }
-#site-precover-loading .sp-formula.gold { color: rgba(232, 208, 150, 0.88); }
-#site-precover-loading .sp-formula.violet { color: rgba(196, 180, 255, 0.86); }
+#site-precover-loading .sp-formula sub,
+#site-precover-loading .sp-formula sup,
+#site-precover-loading .sp-symbol-orbit sub,
+#site-precover-loading .sp-symbol-orbit sup {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+#site-precover-loading .sp-formula sup,
+#site-precover-loading .sp-symbol-orbit sup {
+  top: -0.45em;
+}
+
+#site-precover-loading .sp-formula sub,
+#site-precover-loading .sp-symbol-orbit sub {
+  bottom: -0.22em;
+}
+
+#site-precover-loading .sp-formula.cyan {
+  color: rgba(154, 218, 255, 0.9);
+  text-shadow: 0 0 12px var(--sp-cyan);
+}
+#site-precover-loading .sp-formula.gold {
+  color: rgba(232, 208, 150, 0.88);
+  text-shadow: 0 0 12px var(--sp-gold);
+}
+#site-precover-loading .sp-formula.violet {
+  color: rgba(196, 180, 255, 0.86);
+  text-shadow: 0 0 12px var(--sp-violet);
+}
 
 #site-precover-loading .sp-inner {
   position: relative;
@@ -422,6 +451,7 @@ html.site-precover-loading-active body {
   }
 }
 </style>
+<noscript><style>#site-precover-loading{display:none!important;}</style></noscript>
 
 <script src="./assets/js/Config/SiteFonts.js"></script>
 <script src="./assets/js/Config/SiteResources.js"></script>
@@ -435,14 +465,14 @@ html.site-precover-loading-active body {
 
     <div class="sp-formula-field" aria-hidden="true">
       <span class="sp-formula" style="left:5%;top:10%;--s:.76rem;--r:-9deg;--o:.28;--t:9.5s;--d:-1.1s">∇ × E = −∂B/∂t</span>
-      <span class="sp-formula gold" style="right:5%;top:11%;--s:.74rem;--r:8deg;--o:.26;--t:10.4s;--d:-3.2s">∇ × B = μ₀J + μ₀ε₀∂E/∂t</span>
-      <span class="sp-formula cyan" style="left:6%;top:28%;--s:.68rem;--r:5deg;--o:.30;--t:8.8s;--d:-5.1s">n² = 1 − ω_pe² / [ω(ω − ω_ce cosθ)]</span>
-      <span class="sp-formula violet" style="right:6%;top:29%;--s:.74rem;--r:-7deg;--o:.28;--t:9.8s;--d:-2.2s">B(r,λ) = B₀(R_E/r)³√(1 + 3sin²λ)</span>
+      <span class="sp-formula gold" style="right:5%;top:11%;--s:.74rem;--r:8deg;--o:.26;--t:10.4s;--d:-3.2s">∇ × B = μ<sub>0</sub>J + μ<sub>0</sub>ε<sub>0</sub>∂E/∂t</span>
+      <span class="sp-formula cyan" style="left:6%;top:28%;--s:.68rem;--r:5deg;--o:.30;--t:8.8s;--d:-5.1s">n<sup>2</sup> = 1 − ω<sub>pe</sub><sup>2</sup> / [ω(ω − ω<sub>ce</sub> cosθ)]</span>
+      <span class="sp-formula violet" style="right:6%;top:29%;--s:.74rem;--r:-7deg;--o:.28;--t:9.8s;--d:-2.2s">B(r,λ) = B<sub>0</sub>(R<sub>E</sub>/r)<sup>3</sup>√(1 + 3sin<sup>2</sup>λ)</span>
       <span class="sp-formula" style="left:5%;top:50%;--s:.68rem;--r:-6deg;--o:.22;--t:11.2s;--d:-4.7s">F = q(E + v × B)</span>
-      <span class="sp-formula cyan" style="right:7%;top:50%;--s:.68rem;--r:9deg;--o:.24;--t:10.6s;--d:-6.0s">v_A = B / √(μ₀ρ)</span>
+      <span class="sp-formula cyan" style="right:7%;top:50%;--s:.68rem;--r:9deg;--o:.24;--t:10.6s;--d:-6.0s">v<sub>A</sub> = B / √(μ<sub>0</sub>ρ)</span>
       <span class="sp-formula" style="left:7%;bottom:25%;--s:.70rem;--r:8deg;--o:.26;--t:9.4s;--d:-3.2s">ρ(∂v/∂t + v·∇v) = J × B − ∇p</span>
-      <span class="sp-formula violet" style="right:6%;bottom:26%;--s:.68rem;--r:-8deg;--o:.25;--t:10.8s;--d:-7.8s">μ = mv_⊥² / (2B)</span>
-      <span class="sp-formula cyan" style="left:16%;bottom:10%;--s:.66rem;--r:-10deg;--o:.21;--t:12s;--d:-5.5s">v_E = (E × B) / B²</span>
+      <span class="sp-formula violet" style="right:6%;bottom:26%;--s:.68rem;--r:-8deg;--o:.25;--t:10.8s;--d:-7.8s">μ = mv<sub>⊥</sub><sup>2</sup> / (2B)</span>
+      <span class="sp-formula cyan" style="left:16%;bottom:10%;--s:.66rem;--r:-10deg;--o:.21;--t:12s;--d:-5.5s">v<sub>E</sub> = (E × B) / B<sup>2</sup></span>
       <span class="sp-formula gold" style="right:18%;bottom:10%;--s:.68rem;--r:10deg;--o:.24;--t:11.4s;--d:-2.8s">∇ · B = 0</span>
     </div>
 
@@ -480,8 +510,8 @@ html.site-precover-loading-active body {
           <span style="--a:0deg">∇</span>
           <span style="--a:45deg">B</span>
           <span style="--a:90deg">E</span>
-          <span style="--a:135deg">ω_ce</span>
-          <span style="--a:180deg">v_A</span>
+          <span style="--a:135deg">ω<sub>ce</sub></span>
+          <span style="--a:180deg">v<sub>A</sub></span>
           <span style="--a:225deg">μ</span>
           <span style="--a:270deg">λ</span>
           <span style="--a:315deg">Dst</span>

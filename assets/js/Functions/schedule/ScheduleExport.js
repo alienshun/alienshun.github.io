@@ -1304,7 +1304,7 @@
     const lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Stardust Math//Schedule Export//EN',
+      'PRODID:-//alienshun//Schedule Export//EN',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
       `X-WR-CALNAME:${escapeICS(calendarName)}`,
@@ -1329,7 +1329,7 @@
           event.day,
           event.periodStart,
           event.periodEnd,
-          'stardust-math.github.io'
+          'alienshun.github.io'
         ].join('-');
 
         const startTime = getStartTime(event.periodStart);

@@ -4,35 +4,10 @@
   const MOUNT_ID = 'mount-life';
   const ROOT_ID = 'life';
 
-  const LIFE_CONTENT = {
-    zh: {
-      heading: '人生',
-      subtitle: '一些喜欢的声音与影像。',
-      sections: [
-        {
-          title: '音乐',
-          items: ['周杰伦']
-        },
-        {
-          title: '电影',
-          items: ['《星际穿越》', '《信条》']
-        }
-      ]
-    },
-    en: {
-      heading: 'Life',
-      subtitle: 'A few favorite sounds and films.',
-      sections: [
-        {
-          title: 'Music',
-          items: ['Jay Chou']
-        },
-        {
-          title: 'Movies',
-          items: ['<em>Interstellar</em>', '<em>Tenet</em>']
-        }
-      ]
-    }
+  const FALLBACK_CONTENT = {
+    heading: 'Life',
+    subtitle: '',
+    sections: []
   };
 
   function getCurrentLang(hint) {
@@ -43,11 +18,25 @@
     return String(raw).toLowerCase() === 'zh' ? 'zh' : 'en';
   }
 
+  function getLifeContent(lang) {
+    if (lang === 'zh' && window.LIFE_CONTENT_ZH) {
+      return window.LIFE_CONTENT_ZH;
+    }
+
+    if (window.LIFE_CONTENT_EN) {
+      return window.LIFE_CONTENT_EN;
+    }
+
+    return FALLBACK_CONTENT;
+  }
+
   function buildLifeInnerHTML(lang) {
-    const data = LIFE_CONTENT[lang] || LIFE_CONTENT.en;
-    const sectionsHTML = data.sections
+    const data = getLifeContent(lang);
+    const sections = Array.isArray(data.sections) ? data.sections : [];
+    const sectionsHTML = sections
       .map((sec) => {
-        const itemsHTML = sec.items.map((item) => `<li>${item}</li>`).join('');
+        const items = Array.isArray(sec.items) ? sec.items : [];
+        const itemsHTML = items.map((item) => `<li>${item}</li>`).join('');
         return `
           <div class="section">
             <h2>${sec.title}</h2>
@@ -57,11 +46,21 @@
       })
       .join('');
 
+    const subtitleHTML = data.subtitle
+      ? `<p class="life-subtitle">${data.subtitle}</p>`
+      : '';
+
     return `
       <div class="life-heading">${data.heading}</div>
-      <p style="text-align:center;color:var(--muted);margin:-10px 0 24px;">${data.subtitle}</p>
+      ${subtitleHTML}
       ${sectionsHTML}
     `;
+  }
+
+  function refreshCursor(root) {
+    if (root && window.CustomCursorAPI && typeof window.CustomCursorAPI.refresh === 'function') {
+      window.CustomCursorAPI.refresh(root);
+    }
   }
 
   function updateLifeLanguage(hint) {
@@ -73,6 +72,7 @@
     const lang = getCurrentLang(hint);
     container.innerHTML = buildLifeInnerHTML(lang);
     root.dataset.renderedLang = lang;
+    refreshCursor(root);
   }
 
   function getMount() {
@@ -87,20 +87,12 @@
       const lang = getCurrentLang();
       mount.insertAdjacentHTML('beforeend', `
         <div id="life" data-rendered-lang="${lang}">
-          <button id="toggle-btn-life">
-            <span><i class="fas fa-sun"></i></span>
-          </button>
-          <div id="clock-life">GMT+8 00:00</div>
-
           <div class="container">
             ${buildLifeInnerHTML(lang)}
           </div>
-
-          <a href="#" class="back-btn" id="life-back-btn">
-            <i class="fas fa-arrow-left"></i>
-          </a>
         </div>
       `);
+      refreshCursor(document.getElementById(ROOT_ID));
       return;
     }
 

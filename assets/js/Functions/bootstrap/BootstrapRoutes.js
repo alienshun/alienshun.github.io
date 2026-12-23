@@ -10,7 +10,7 @@
   const PAGE_DOM_IDS = {};
   const ROUTE_SEGMENTS = [];
 
-  const SCROLL_STORAGE_PREFIX = 'stardust-page-scroll:';
+  const SCROLL_STORAGE_PREFIX = 'alienshun-page-scroll:';
 
   let currentScrollKey = null;
   let isRestoringScroll = false;

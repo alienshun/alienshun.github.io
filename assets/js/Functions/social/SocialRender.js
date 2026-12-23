@@ -113,7 +113,7 @@
               <a
                 id="giscus-github-link"
                 class="comments-github-icon"
-                href="https://github.com/alienshun/new-homepage-testing/discussions/2"
+                href="https://github.com/alienshun/alienshun.github.io/discussions"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Open discussion on GitHub"

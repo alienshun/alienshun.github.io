@@ -11,7 +11,6 @@
 
   let afterCoverWarmupStarted = false;
   let afterFirstPageWarmupStarted = false;
-  let lifeDisplayFontWarmupStarted = false;
 
   const intentWarmTimers = Object.create(null);
 
@@ -50,23 +49,6 @@
     }
 
     return loader.warmPage(page, reason || 'bootstrap');
-  }
-
-  function warmLifeDisplayFontsAfterLife() {
-    if (lifeDisplayFontWarmupStarted) return;
-
-    lifeDisplayFontWarmupStarted = true;
-
-    const preloader = window.SitePreloader;
-
-    if (!preloader || typeof preloader.warmFontGroupWhenIdle !== 'function') {
-      return;
-    }
-
-    preloader.warmFontGroupWhenIdle('lifeDisplay', {
-      timeout: 3000,
-      reason: 'after-life-warmup'
-    });
   }
 
   function scheduleWarmupSequence(pages, options) {
@@ -134,12 +116,7 @@
       startDelay: warmupConfig.delayAfterCover || 250,
       gap: warmupConfig.delayBetweenPages || 350,
       idleDelay: warmupConfig.idleAfterCover || 150,
-      reason: 'after-cover',
-      afterPageWarmup(page) {
-        if (page === 'life') {
-          warmLifeDisplayFontsAfterLife();
-        }
-      }
+      reason: 'after-cover'
     });
   }
 
@@ -152,12 +129,7 @@
       startDelay: warmupConfig.delayAfterFirstPage || 600,
       gap: warmupConfig.delayBetweenPages || 350,
       idleDelay: warmupConfig.idleAfterFirstPage || 500,
-      reason: 'after-first-page',
-      afterPageWarmup(page) {
-        if (page === 'life') {
-          warmLifeDisplayFontsAfterLife();
-        }
-      }
+      reason: 'after-first-page'
     });
   }
 
@@ -193,7 +165,6 @@
   function resetWarmupState() {
     afterCoverWarmupStarted = false;
     afterFirstPageWarmupStarted = false;
-    lifeDisplayFontWarmupStarted = false;
 
     Object.keys(intentWarmTimers).forEach((page) => {
       clearTimeout(intentWarmTimers[page]);
@@ -207,7 +178,6 @@
     validPages,
     warmPage,
     scheduleWarmupSequence,
-    warmLifeDisplayFontsAfterLife,
     startAfterCoverWarmup,
     startAfterFirstPageWarmup,
     warmPageByIntent,

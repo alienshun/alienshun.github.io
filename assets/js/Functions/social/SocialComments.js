@@ -2,10 +2,10 @@
   'use strict';
 
   const GISCUS_CONFIG = {
-    repo: 'alienshun/new-homepage-testing',
-    repoId: 'R_kgDOPFvFdg',
+    repo: 'alienshun/alienshun.github.io',
+    repoId: '',
     mapping: 'number',
-    term: '2',
+    term: '',
     reactionsEnabled: '0',
     emitMetadata: '0',
     inputPosition: 'top',
@@ -136,8 +136,8 @@
 
   /*
    * Giscus comments disabled.
-   * To re-enable: uncomment observeContainer() below and make sure your
-   * GitHub repo has the Giscus App installed and Discussion #2 exists.
+   * To re-enable: uncomment observeContainer() below, make sure your
+   * GitHub repo has the Giscus App installed, and fill in repoId and term.
    *
 function observeContainer() {
     const container = document.getElementById('giscus-container');
